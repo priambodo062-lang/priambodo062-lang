@@ -13,15 +13,30 @@
   <img src="https://komarev.com/ghpvc/?username=priambodo062-lang&label=Profile%20views&color=e11d48&style=for-the-badge" alt="priambodo062-lang" />
 </p>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### 👨‍💻 Tentang Aku & Cara Kerja
-- 💻 Mengembangkan aplikasi web responsif berbasis **HTML5, CSS3, JavaScript, PHP, dan Laravel**
-- 🗄️ Berpengalaman merancang database relasional menggunakan **MySQL & SQL** serta membangun sistem **CRUD**
-- 🎨 Tertarik pada perancangan antarmuka yang rapi melalui **UI/UX Design** dan eksplorasi skrip **Python**
-- 🤖 Memanfaatkan **AI Tools** untuk mempercepat proses *learning*, *debugging*, dokumentasi proyek, dan kolaborasi tim
+### 👨‍💻 Tentang Aku
+- 💻 Mengembangkan web responsif dengan **HTML5, CSS3, JS, PHP, & Laravel**
+- 🗄️ Merancang database **MySQL** & aplikasi **CRUD**
+- 🎨 Fokus pada **UI/UX Design** yang bersih
+- 🤖 Memanfaatkan **AI Tools** untuk mempercepat pengembangan & dokumentasi
 
----
+</td>
+    <td width="50%" valign="top">
+
+### 🛠️ Stack & Workflow
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,py,git,github,figma&theme=dark" />
+</p>
+
+**Pendukung:** Problem Solving, Critical Thinking, Teamwork, Presentasi & Dokumentasi, MS Word & Excel.
+
+</td>
+  </tr>
+</table>
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
