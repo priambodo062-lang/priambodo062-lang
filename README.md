@@ -49,3 +49,11 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=priambodo062-lang&theme=synthwave&hide_border=true" alt="GitHub Streak" />
 </p>
+### 🐍 Contribution Snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priambodo062-lang/priambodo062-lang/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priambodo062-lang/priambodo062-lang/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/priambodo062-lang/priambodo062-lang/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
